@@ -1,0 +1,18 @@
+{
+  "advisory_id": "ICSA-26-141-03",
+  "publish_date": "2026-05-20",
+  "vendor": "Schneider Electric",
+  "product_family": "Modicon M340",
+  "affected_models": ["BMXP342020"],
+  "firmware_range": {
+    "vulnerable_below": "V3.80",
+    "fixed_in": "V3.80"
+  },
+  "cve_ids": ["CVE-2026-33333"],
+  "cvss_score": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+  "attack_vector_summary": "Network messages may alter controller logic.",
+  "mitre_attack_ics": ["T0831"],
+  "recommended_actions": ["Upgrade firmware and restrict controller network access."],
+  "plain_language_summary": "Affected RTUs may allow unauthorized logic manipulation."
+}

@@ -1,0 +1,3 @@
+ICSA-26-141-03 Schneider Electric Modicon M340 advisory.
+Affected models include BMXP342020.
+Firmware before V3.80 is vulnerable.

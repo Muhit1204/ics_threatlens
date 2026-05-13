@@ -1,0 +1,25 @@
+assets:
+  - asset_id: PLC-DOCK-01
+    vendor: Siemens
+    product_family: SIMATIC S7-1500
+    model: 6ES7 515-2AM02-0AB0
+    firmware_version: V2.9.4
+    location: Dock Crane Control Room A
+    criticality: high
+    network_zone: OT-Zone-1
+  - asset_id: HMI-TERMINAL-03
+    vendor: Rockwell Automation
+    product_family: PanelView Plus 7
+    model: 2711P-T15C22D9P
+    firmware_version: V12.011
+    location: Terminal Operations Center
+    criticality: medium
+    network_zone: OT-Zone-2
+  - asset_id: RTU-PUMP-07
+    vendor: Schneider Electric
+    product_family: Modicon M340
+    model: BMXP342020
+    firmware_version: V3.60
+    location: Fuel Transfer Station
+    criticality: high
+    network_zone: OT-Zone-3

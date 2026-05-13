@@ -1,0 +1,18 @@
+{
+  "advisory_id": "ICSA-26-120-02",
+  "publish_date": "2026-04-29",
+  "vendor": "Rockwell Automation",
+  "product_family": "PanelView Plus 7",
+  "affected_models": ["2711P-T15C22D9P"],
+  "firmware_range": {
+    "vulnerable_below": "V13.000",
+    "fixed_in": "V13.000"
+  },
+  "cve_ids": ["CVE-2026-22222"],
+  "cvss_score": 8.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+  "attack_vector_summary": "Authenticated network access may alter HMI behavior.",
+  "mitre_attack_ics": ["T0836"],
+  "recommended_actions": ["Update to V13.000 or later."],
+  "plain_language_summary": "Older HMI firmware may be vulnerable to unauthorized changes."
+}

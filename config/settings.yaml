@@ -1,0 +1,16 @@
+ai:
+  provider: gemini
+  model: gemini-1.5-flash
+  endpoint: https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent
+  api_audit_log: cache/api_audit.log
+  app_log: cache/app.log
+  max_api_calls_per_session: 50
+  api_call_delay_seconds: 2
+  rate_limit_backoff_seconds: 30
+  max_retries_on_rate_limit: 1
+paths:
+  cache_dir: cache
+  output_dir: output
+offline:
+  default: true
+  fixture_dir: tests/fixtures

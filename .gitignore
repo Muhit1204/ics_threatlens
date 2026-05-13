@@ -1,0 +1,24 @@
+# Security: secrets and local runtime state
+.env
+.venv/
+cache/
+output/
+
+# Security: compiled bytecode must not be tracked
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Local tooling
+.pytest_cache/
+.mypy_cache/
+*.log
+
+# Local planning and assistant context
+PROJECT_CONTEXT.md
+PLAN.md
+implementation_PLAN.md
+ICS-ThreatLens-Project-Spec_1.md
+ICS-ThreatLens-GUARDRAILS.md

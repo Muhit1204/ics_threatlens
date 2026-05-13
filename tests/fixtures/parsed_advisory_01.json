@@ -1,0 +1,21 @@
+{
+  "advisory_id": "ICSA-26-089-01",
+  "publish_date": "2026-03-30",
+  "vendor": "Siemens",
+  "product_family": "SIMATIC S7-1500",
+  "affected_models": ["6ES7 515-2AM02-0AB0"],
+  "firmware_range": {
+    "vulnerable_below": "V3.1.2",
+    "fixed_in": "V3.1.2"
+  },
+  "cve_ids": ["CVE-2026-12345"],
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "attack_vector_summary": "Remote code execution via crafted controller packets.",
+  "mitre_attack_ics": ["T0855", "T0831"],
+  "recommended_actions": [
+    "Update firmware to V3.1.2 or later.",
+    "Restrict engineering protocol access to authorized workstations."
+  ],
+  "plain_language_summary": "Affected controllers on older firmware may allow remote code execution."
+}

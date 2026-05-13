@@ -1,0 +1,3 @@
+ICSA-26-089-01 Siemens SIMATIC S7-1500 advisory.
+Affected models include 6ES7 515-2AM02-0AB0.
+Firmware before V3.1.2 is vulnerable.

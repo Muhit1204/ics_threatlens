@@ -4,6 +4,10 @@
 cache/
 output/
 
+# Explicitly track the Python source package despite cache/ rule above
+!ics_threatlens/cache/
+!ics_threatlens/cache/**
+
 # Security: compiled bytecode must not be tracked
 __pycache__/
 *.pyc

@@ -44,6 +44,7 @@ class ParsedAdvisory:
     mitre_attack_ics: list[str]
     recommended_actions: list[str]
     plain_language_summary: str
+    source_url: str = ""
 
 
 @dataclass(frozen=True)
@@ -72,3 +73,15 @@ class Report:
     advisories: list[ParsedAdvisory]
     assets: list[Asset]
     matches: list[AdvisoryMatch]
+
+    @property
+    def unmatched_advisories(self) -> list[ParsedAdvisory]:
+        """Advisories that produced no inventory match."""
+        matched_ids = {m.advisory.advisory_id for m in self.matches}
+        return [a for a in self.advisories if a.advisory_id not in matched_ids]
+
+    @property
+    def unaffected_asset_count(self) -> int:
+        """Assets with no current advisory match."""
+        matched_asset_ids = {m.asset.asset_id for m in self.matches}
+        return sum(1 for a in self.assets if a.asset_id not in matched_asset_ids)

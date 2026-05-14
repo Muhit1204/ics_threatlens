@@ -8,9 +8,20 @@ ai:
   api_call_delay_seconds: 2
   rate_limit_backoff_seconds: 30
   max_retries_on_rate_limit: 1
+  claude:
+    model: claude-haiku-4-5-20251001
+    max_tokens: 1024
 paths:
   cache_dir: cache
   output_dir: output
 offline:
   default: true
   fixture_dir: tests/fixtures
+scoring:
+  cvss_multiplier: 10
+  criticality_multiplier: 10
+  criticality_weights:
+    low: 1
+    medium: 2
+    high: 3
+    critical: 4

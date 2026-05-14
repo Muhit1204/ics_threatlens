@@ -17,5 +17,6 @@
     "Update firmware to V3.1.2 or later.",
     "Restrict engineering protocol access to authorized workstations."
   ],
-  "plain_language_summary": "Affected controllers on older firmware may allow remote code execution."
+  "plain_language_summary": "Affected controllers on older firmware may allow remote code execution.",
+  "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-089-01"
 }

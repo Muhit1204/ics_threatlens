@@ -4,3 +4,5 @@ httpx==0.28.1
 python-dotenv==1.2.2
 feedparser==6.0.12
 semver==3.0.4
+anthropic==0.43.0
+rich==13.9.4

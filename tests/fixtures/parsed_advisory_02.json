@@ -14,5 +14,6 @@
   "attack_vector_summary": "Authenticated network access may alter HMI behavior.",
   "mitre_attack_ics": ["T0836"],
   "recommended_actions": ["Update to V13.000 or later."],
-  "plain_language_summary": "Older HMI firmware may be vulnerable to unauthorized changes."
+  "plain_language_summary": "Older HMI firmware may be vulnerable to unauthorized changes.",
+  "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-120-02"
 }

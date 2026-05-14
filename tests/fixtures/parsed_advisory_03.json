@@ -14,5 +14,6 @@
   "attack_vector_summary": "Network messages may alter controller logic.",
   "mitre_attack_ics": ["T0831"],
   "recommended_actions": ["Upgrade firmware and restrict controller network access."],
-  "plain_language_summary": "Affected RTUs may allow unauthorized logic manipulation."
+  "plain_language_summary": "Affected RTUs may allow unauthorized logic manipulation.",
+  "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-141-03"
 }

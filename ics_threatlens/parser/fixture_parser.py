@@ -47,4 +47,5 @@ def advisory_from_dict(data: dict[str, Any]) -> ParsedAdvisory:
         mitre_attack_ics=[str(item) for item in data.get("mitre_attack_ics", [])],
         recommended_actions=[str(item) for item in data.get("recommended_actions", [])],
         plain_language_summary=str(data.get("plain_language_summary", "")),
+        source_url=str(data.get("source_url", "")),
     )

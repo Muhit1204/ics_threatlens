@@ -8,8 +8,13 @@ from ics_threatlens.models import AdvisoryMatch, Asset, ParsedAdvisory
 from ics_threatlens.matching.scorer import score_match
 
 
-def match_advisories(assets: list[Asset], advisories: list[ParsedAdvisory]) -> list[AdvisoryMatch]:
+def match_advisories(
+    assets: list[Asset],
+    advisories: list[ParsedAdvisory],
+    scoring_config: dict | None = None,
+) -> list[AdvisoryMatch]:
     """Return sorted local matches for assets and parsed advisories."""
+    score_kwargs = _scoring_kwargs(scoring_config)
     matches: list[AdvisoryMatch] = []
     for advisory in advisories:
         for asset in assets:
@@ -19,11 +24,27 @@ def match_advisories(assets: list[Asset], advisories: list[ParsedAdvisory]) -> l
                     AdvisoryMatch(
                         asset=asset,
                         advisory=advisory,
-                        priority=score_match(asset, advisory),
+                        priority=score_match(asset, advisory, **score_kwargs),
                         reasons=reasons,
                     )
                 )
     return sorted(matches, key=lambda item: item.priority.value, reverse=True)
+
+
+def _scoring_kwargs(scoring_config: dict | None) -> dict:
+    """Extract scorer keyword arguments from optional config dict."""
+    if not scoring_config:
+        return {}
+    kwargs = {}
+    if "cvss_multiplier" in scoring_config:
+        kwargs["cvss_multiplier"] = float(scoring_config["cvss_multiplier"])
+    if "criticality_multiplier" in scoring_config:
+        kwargs["criticality_multiplier"] = float(scoring_config["criticality_multiplier"])
+    if "criticality_weights" in scoring_config:
+        kwargs["criticality_weights"] = {
+            k: int(v) for k, v in scoring_config["criticality_weights"].items()
+        }
+    return kwargs
 
 
 def match_reasons(asset: Asset, advisory: ParsedAdvisory) -> list[str]:
